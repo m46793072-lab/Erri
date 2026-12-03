@@ -5,7 +5,7 @@ on:
     paths: ['ruang-tka-smp/**', '.github/workflows/ruang-tka-smp.yml']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -27,6 +27,17 @@ jobs:
           VITE_BASE_PATH: /Erri/smp/
           VITE_SUPABASE_URL: https://dpazuqiumdidkzgvycll.supabase.co
           VITE_SUPABASE_PUBLISHABLE_KEY: sb_publishable_U8x-IYYzXR8eDLCICl7qRQ_tB_oEj6M
+      - name: Sync compiled SMP files to main for direct Pages serving
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p smp
+          cp -a ruang-tka-smp/dist/. smp/
+          git add smp
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish compiled SMP site [skip ci]"
+            git push origin HEAD:main
+          fi
       - name: Preserve existing site and stage SMP
         run: |
           mkdir -p site
