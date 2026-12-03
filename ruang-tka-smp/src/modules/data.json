@@ -1,6 +1,783 @@
 [
-{"id":1,"title":"Kosakata Umum dan Khusus","goal":"Murid dapat membedakan kata umum dan khusus, mengenali hubungan cakupan makna, dan menentukan kosakata bidang tertentu berdasarkan konteks.","sections":[["Konsep dasar","Kata umum mencakup banyak anggota atau jenis. Kata khusus menunjuk anggota yang lebih terbatas. Kendaraan mencakup sepeda, bus, dan kereta. Hubungan ini bersifat relatif: sepeda lebih khusus daripada kendaraan, tetapi lebih umum daripada sepeda lipat."],["Istilah bidang tertentu","Bidang kesehatan menggunakan istilah seperti tensimeter dan stetoskop; bidang lingkungan menggunakan kompos dan biopori; bidang teknologi menggunakan peramban dan router. Istilah khusus menyatakan objek atau konsep yang tepat. Tidak semua kata yang terasa asing merupakan kata khusus; periksa apakah maknanya lebih sempit dalam konteks."],["Contoh sehari-hari","Saat belanja, ibu meminta buah. Jika ibu meminta mangga, pilihan lebih terbatas. Saat membuat laporan kebun, kata tanaman belum cukup tepat apabila yang diamati adalah tanaman anggrek. Dalam pengumuman umum, kata yang luas dapat lebih tepat jika berbagai jenis memang dimaksudkan."],["Langkah mengerjakan soal","1. Baca teks dan tentukan bidangnya. 2. Tandai kata yang dibandingkan. 3. Uji dengan kalimat 'X merupakan jenis Y'. 4. Pilih kata yang cakupannya sesuai permintaan, bukan sekadar kata yang sering muncul. 5. Periksa kembali apakah seluruh anggota tercakup."],["Kesalahan umum","Menganggap kata panjang selalu lebih khusus; memilih satu anggota untuk mewakili kelompok yang berbeda; atau mengabaikan konteks bidang. Kata alat dapat mencakup termometer, tetapi tidak semua alat adalah termometer."]],"table":{"headers":["Bidang","Umum","Khusus"],"rows":[["Kesehatan","alat kesehatan","tensimeter, stetoskop"],["Pertanian","tanaman pangan","padi, jagung"],["Seni","karya seni rupa","kolase, cukil kayu"]]},"diagram":["Kendaraan","Kendaraan darat","Sepeda","Sepeda lipat"],"worked":{"text":"Di bengkel, mekanik memeriksa obeng, tang, dan kunci pas sebelum memperbaiki sepeda.","question":"Kata umum yang mencakup obeng, tang, dan kunci pas adalah?","answer":"Perkakas. Ketiga benda adalah jenis perkakas; sepeda adalah benda yang diperbaiki, bukan anggota kelompok tersebut."},"practice":[{"q":"Kata khusus dari alat musik?","options":["benda","angklung","hiburan"],"a":1,"why":"Angklung merupakan jenis alat musik."},{"q":"Kelompok yang mencakup nila dan lele?","options":["ikan","lele","kolam"],"a":0,"why":"Keduanya jenis ikan; kolam adalah tempat."},{"q":"Istilah yang paling spesifik untuk alat pengukur suhu?","options":["alat","benda","termometer"],"a":2,"why":"Termometer memiliki fungsi pengukuran suhu."}],"summary":"Uji hubungan cakupan makna dan gunakan konteks bidang. Kata khusus menamai anggota dengan lebih tepat.","reflection":"Tuliskan tiga pasangan kata umum–khusus dari lingkungan sekolah dan alasan pengelompokannya."},
-{"id":2,"title":"Identifikasi Objek dalam Teks Fiksi dan Nonfiksi","goal":"Murid dapat menemukan objek melalui ciri fisik, fungsi, lokasi, dan kosakata penanda dalam teks fiksi maupun nonfiksi.","sections":[["Konsep dasar","Objek adalah sesuatu yang dibicarakan atau digambarkan, misalnya benda, tempat, makhluk hidup, atau alat. Teks tidak selalu menyebut nama objek secara langsung. Pembaca menggunakan petunjuk kosakata yang merujuk pada bentuk, bagian, bahan, fungsi, dan kebiasaan objek."],["Fiksi dan nonfiksi","Dalam fiksi, ciri dapat muncul melalui tindakan tokoh: Rika menatap jarum penunjuk arah yang tetap menghadap utara. Dalam nonfiksi, ciri dapat muncul dalam uraian ilmiah: alat tersebut mempunyai jarum magnet yang menunjukkan arah. Keduanya dapat mengarah pada kompas."],["Contoh sehari-hari","Di kantin, sebuah wadah memiliki tutup rapat dan dinding berlapis untuk mempertahankan suhu minuman. Petunjuk fungsi membedakannya dari gelas biasa. Di laboratorium, kaca objek dan lensa okuler merupakan petunjuk mikroskop."],["Langkah mengerjakan soal","1. Tentukan objek yang dirujuk. 2. Garisbawahi ciri fisik dan fungsi. 3. Bandingkan dengan semua opsi. 4. Singkirkan pilihan yang bertentangan dengan satu ciri penting. 5. Pilih objek yang cocok dengan seluruh petunjuk utama."],["Kesalahan umum","Mengandalkan satu ciri umum seperti berkaki tiga; memilih karena pengalaman pribadi; atau terpaku pada lokasi. Tripod kamera dan penyangga kanvas sama-sama dapat berkaki tiga, tetapi fungsinya berbeda."]],"table":{"headers":["Jenis petunjuk","Contoh","Objek"],"rows":[["Bagian","jarum magnet","kompas"],["Fungsi","mengukur suhu","termometer"],["Bentuk dan fungsi","lensa, memperbesar benda kecil","mikroskop"]]},"diagram":["Baca teks","Kumpulkan ciri","Cocokkan semua ciri","Tentukan objek"],"worked":{"text":"Di tepi lapangan, alat berdiri tegak dengan penampang corong. Air hujan masuk ke wadah berskala; petugas mencatat jumlahnya setiap pagi.","question":"Objek apa yang digambarkan?","answer":"Penakar hujan. Corong dan wadah berskala yang mengumpulkan air hujan membedakannya dari alat pengukur angin."},"practice":[{"q":"Objek mempunyai senar, badan berongga, dan dimainkan dengan dipetik. Apakah objeknya?","options":["seruling","gitar","gendang"],"a":1,"why":"Senar dan cara dipetik menunjuk gitar."},{"q":"Petunjuk paling menentukan untuk termometer?","options":["berwarna putih","ada di kelas","mengukur suhu"],"a":2,"why":"Fungsi mengukur suhu paling spesifik."},{"q":"Alat dengan kaca objek dan lensa okuler?","options":["mikroskop","teleskop","kompas"],"a":0,"why":"Kedua bagian tersebut khas mikroskop."}],"summary":"Gunakan gabungan ciri, terutama fungsi dan bagian khas; jangan hanya menebak dari satu kata.","reflection":"Deskripsikan sebuah benda tanpa menyebut namanya. Catat tiga petunjuk penentu."},
-{"id":3,"title":"Ikhtisar dan Bagan","goal":"Murid dapat memilih informasi utama, menyusun ikhtisar yang akurat, serta mengubah informasi menjadi bagan yang tepat.","sections":[["Konsep dasar","Ikhtisar adalah penyajian kembali inti informasi secara ringkas tanpa mengubah makna. Ikhtisar tidak harus mengikuti susunan kalimat sumber, tetapi fakta, hubungan sebab akibat, dan urutan yang penting harus dipertahankan. Bagan menyajikan hubungan informasi secara visual."],["Memilih bentuk bagan","Gunakan bagan alir untuk tahapan kegiatan; bagan pohon untuk klasifikasi atau pembagian tugas; bagan sebab-akibat untuk menunjukkan hubungan masalah dan akibat. Jangan mengubah hubungan sejajar menjadi urutan waktu apabila teks tidak menyatakannya."],["Contoh sehari-hari","Pengurus kelas memilah sampah, menimbang, dan mencatat berat. Ikhtisar: pengurus kelas mengelola sampah melalui pemilahan, penimbangan, dan pencatatan. Bagan alir mempertahankan ketiga tahap. Warna kantong tidak perlu dimasukkan kecuali menjadi informasi penting."],["Langkah mengerjakan soal","1. Baca seluruh teks. 2. Temukan topik dan inti setiap bagian. 3. Tandai penanda hubungan seperti setelah, karena, sehingga, dan terdiri atas. 4. Buang rincian yang tidak diperlukan. 5. Susun kalimat ringkas atau bagan. 6. Cocokkan kembali dengan teks sumber."],["Kesalahan umum","Menambahkan opini; menukar sebab dengan akibat; menghapus tindakan utama; menganggap semua detail sama penting; atau membalik urutan prosedur. Ikhtisar yang pendek tetapi salah fakta tetap tidak tepat."]],"table":{"headers":["Hubungan","Penanda","Bentuk bagan"],"rows":[["Urutan","kemudian, setelah","alur"],["Klasifikasi","terdiri atas, dibagi","pohon"],["Sebab-akibat","karena, sehingga","panah sebab-akibat"]]},"diagram":["Sampah dipilah","Ditimbang","Berat dicatat","Diserahkan"],"worked":{"text":"Tim literasi mengumpulkan usulan buku dari setiap kelas, menyeleksi berdasarkan kebutuhan, dan menyerahkan daftar kepada perpustakaan.","question":"Bagaimana ikhtisar yang tepat?","answer":"Tim literasi menghimpun dan menyeleksi usulan buku sebelum menyerahkan daftar kepada perpustakaan. Tiga tindakan utama dipertahankan dan tidak ada informasi baru."},"practice":[{"q":"Teks berisi langkah mencuci, mengiris, lalu mengeringkan. Bentuk bagan?","options":["pohon","alur","perbandingan"],"a":1,"why":"Ketiga tindakan mempunyai urutan waktu."},{"q":"Tiga tim bekerja sejajar dengan tugas berbeda. Bentuk bagan?","options":["alur waktu","sebab akibat","pohon pembagian"],"a":2,"why":"Tugas sejajar sesuai bagan bercabang."},{"q":"Apa syarat ikhtisar yang akurat?","options":["mempertahankan inti dan hubungan fakta","menambah kesimpulan pribadi","mengutip semua detail"],"a":0,"why":"Ikhtisar ringkas tanpa mengubah makna."}],"summary":"Pertahankan informasi inti, hubungan, dan urutan yang penting. Gunakan bentuk bagan sesuai struktur teks.","reflection":"Buat bagan alir dari aktivitas pagi di sekolah; jelaskan rincian yang tidak perlu dimasukkan."},
-{"id":4,"title":"Informasi Tersurat","goal":"Murid dapat menemukan informasi yang dinyatakan secara langsung, membedakan informasi yang tertulis dengan asumsi, dan membuktikan jawaban menggunakan kutipan teks.","sections":[["Konsep dasar","Informasi tersurat adalah informasi yang disampaikan langsung melalui kata, kalimat, angka, tabel, atau keterangan dalam teks. Jawaban dapat diparafrasakan, tetapi maknanya tidak boleh berubah. Informasi tersirat membutuhkan inferensi; modul ini berfokus pada informasi yang tertulis."],["Pemetaan pertanyaan","Apa menanyakan peristiwa atau benda; siapa menanyakan pelaku; kapan menanyakan waktu; di mana menanyakan tempat; mengapa menanyakan alasan yang disebut; bagaimana menanyakan cara atau proses. Perhatikan batasan seperti maksimal, sebelum, sesudah, hanya, dan kecuali."],["Contoh sehari-hari","Pengumuman menyatakan pendaftaran berlangsung 4–10 Agustus dan karya dikumpulkan 12 Agustus. Tanggal 10 adalah akhir pendaftaran, bukan akhir pengumpulan. Pada laporan jumlah buku, 20 buku fiksi dan 10 buku nonfiksi tidak boleh tertukar."],["Langkah mengerjakan soal","1. Baca pertanyaan dan tandai kata kunci. 2. Temukan bagian teks yang memuat kata kunci atau padanannya. 3. Baca kalimat lengkap beserta keterangannya. 4. Bandingkan setiap opsi dengan teks. 5. Tunjukkan bukti langsung. Untuk MCMA periksa semua opsi secara mandiri; untuk kategori putuskan setiap pernyataan."],["Kesalahan umum","Mencocokkan kata tanpa membaca konteks; menukar jumlah dan waktu; menyimpulkan sesuatu yang masuk akal tetapi tidak tertulis; menganggap satu opsi benar membuat semua opsi lain salah dalam MCMA."]],"table":{"headers":["Pertanyaan","Informasi","Contoh bukti"],"rows":[["Kapan?","waktu","pukul 08.00"],["Siapa?","pelaku","tim OSIS"],["Berapa?","jumlah","18 peserta"],["Di mana?","tempat","perpustakaan"]]},"diagram":["Pertanyaan","Kata kunci","Bukti teks","Jawaban"],"worked":{"text":"Klub jurnalistik bertemu setiap Rabu pukul 14.30 di ruang multimedia. Peserta membawa buku catatan.","question":"Kapan dan di mana pertemuan berlangsung?","answer":"Setiap Rabu pukul 14.30 di ruang multimedia. Kedua keterangan tercantum pada kalimat pertama."},"practice":[{"q":"Teks: Rina membeli dua buku dan tiga pensil. Berapa pensil?","options":["dua","tiga","lima"],"a":1,"why":"Jumlah pensil tertulis tiga."},{"q":"Teks: Kegiatan dimulai Jumat di aula. Tempat kegiatan?","options":["aula","perpustakaan","lapangan"],"a":0,"why":"Aula disebut langsung."},{"q":"Teks: Pendaftaran maksimal 10 peserta. Pernyataan sesuai?","options":["harus 10 peserta","minimal 10 peserta","tidak lebih dari 10 peserta"],"a":2,"why":"Maksimal berarti batas atas."}],"summary":"Gunakan bukti yang tertulis, perhatikan batasan, dan hindari asumsi. Jawaban tepat dapat dibuktikan dengan teks.","reflection":"Temukan pengumuman di sekolah. Tulis empat pertanyaan tersurat dan kutip bukti jawaban masing-masing."}
+  {
+    "id": 1,
+    "title": "Kosakata Umum dan Khusus",
+    "goal": "Murid dapat membedakan kata umum dan khusus, mengenali hubungan cakupan makna, dan menentukan kosakata bidang tertentu berdasarkan konteks.",
+    "sections": [
+      [
+        "Konsep dasar",
+        "Kata umum mencakup banyak anggota atau jenis. Kata khusus menunjuk anggota yang lebih terbatas. Kendaraan mencakup sepeda, bus, dan kereta. Hubungan ini bersifat relatif: sepeda lebih khusus daripada kendaraan, tetapi lebih umum daripada sepeda lipat."
+      ],
+      [
+        "Istilah bidang tertentu",
+        "Bidang kesehatan menggunakan istilah seperti tensimeter dan stetoskop; bidang lingkungan menggunakan kompos dan biopori; bidang teknologi menggunakan peramban dan router. Istilah khusus menyatakan objek atau konsep yang tepat. Tidak semua kata yang terasa asing merupakan kata khusus; periksa apakah maknanya lebih sempit dalam konteks."
+      ],
+      [
+        "Contoh sehari-hari",
+        "Saat belanja, ibu meminta buah. Jika ibu meminta mangga, pilihan lebih terbatas. Saat membuat laporan kebun, kata tanaman belum cukup tepat apabila yang diamati adalah tanaman anggrek. Dalam pengumuman umum, kata yang luas dapat lebih tepat jika berbagai jenis memang dimaksudkan."
+      ],
+      [
+        "Langkah mengerjakan soal",
+        "1. Baca teks dan tentukan bidangnya. 2. Tandai kata yang dibandingkan. 3. Uji dengan kalimat 'X merupakan jenis Y'. 4. Pilih kata yang cakupannya sesuai permintaan, bukan sekadar kata yang sering muncul. 5. Periksa kembali apakah seluruh anggota tercakup."
+      ],
+      [
+        "Kesalahan umum",
+        "Menganggap kata panjang selalu lebih khusus; memilih satu anggota untuk mewakili kelompok yang berbeda; atau mengabaikan konteks bidang. Kata alat dapat mencakup termometer, tetapi tidak semua alat adalah termometer."
+      ],
+      [
+        "Hierarki makna bertingkat",
+        "Hubungan kata umum dan khusus (hipernim–hiponim) dapat memiliki beberapa tingkat. Makhluk hidup → hewan → burung → burung pemangsa → elang. Elang termasuk burung, tetapi burung tidak selalu elang. Kata umum yang paling tepat bergantung pada anggota yang disebutkan: elang dan merpati termasuk burung, sedangkan elang dan kelinci lebih tepat dikelompokkan sebagai hewan. Jangan memilih kategori terluas jika tersedia kategori lebih dekat yang mencakup semua anggota."
+      ],
+      [
+        "Membedakan jenis, bagian, fungsi, dan tempat",
+        "Uji hubungan dengan kalimat “X adalah jenis Y”. Roda bukan jenis sepeda; roda adalah bagian sepeda. Puskesmas bukan jenis stetoskop; puskesmas adalah tempat pelayanan kesehatan. Penyiangan bukan jenis cangkul; penyiangan ialah kegiatan yang dapat menggunakan alat tertentu. Kata-kata yang muncul dalam satu bidang tidak otomatis berada dalam kelompok makna yang sama."
+      ],
+      [
+        "Kosakata teknis dan kosakata sehari-hari",
+        "Istilah teknis mempunyai makna tertentu dalam suatu bidang. Dalam teks lingkungan, sedimentasi berarti pengendapan partikel yang terbawa air atau angin. Dalam teks ekonomi, inflasi mengacu pada kenaikan tingkat harga barang dan jasa secara umum dan terus-menerus, bukan sekadar satu barang menjadi mahal. Kata umum seperti perubahan, proses, atau alat membantu pembaca mengenali kelas makna, sedangkan istilah khusus memberi ketepatan."
+      ],
+      [
+        "Kata khusus dalam konteks yang berbeda",
+        "Satu bentuk kata dapat bermakna berbeda menurut bidang. Kata jaringan dalam biologi dapat merujuk kumpulan sel yang sejenis atau bekerja sama, sedangkan dalam teknologi dapat merujuk sistem perangkat yang saling terhubung. Kalimat sebelum dan sesudah istilah memberi petunjuk. Jangan mengandalkan satu arti yang biasa digunakan jika konteks teks menunjukkan bidang lain."
+      ],
+      [
+        "Memilih generalisasi yang tepat",
+        "Baca daftar anggota, cari ciri yang dimiliki semuanya, lalu pilih kategori paling sempit yang masih mencakup semua. Jika teks menyebut cerpen, novel, dan roman, “prosa fiksi” lebih tepat daripada “karya” apabila keduanya tersedia. Jika ditambah puisi, kategori itu tidak lagi cukup: gunakan kategori karya sastra. Generalisasi harus mengikuti cakupan teks, bukan pengetahuan yang tidak diperlukan."
+      ],
+      [
+        "Bedah soal menantang",
+        "Stimulus: Tim memeriksa higrometer, termometer, dan anemometer untuk mencatat kelembapan, suhu, dan kecepatan angin. Ketiganya ditempatkan di pos pengamatan. Pertanyaan: kelompok yang paling tepat untuk tiga benda tersebut? A peralatan pengamatan cuaca; B unsur cuaca; C pos pengamatan; D alat ukur suhu. Jawaban A. B adalah hal yang diukur; C tempat; D hanya mencakup termometer. Periksa setiap opsi dengan uji “jenis dari”."
+      ],
+      [
+        "Strategi MCMA dan kategori",
+        "Pada MCMA, putuskan benar-salah setiap opsi secara mandiri; bisa lebih dari satu jawaban benar. Pada kategori, baca apakah pernyataannya menggolongkan benda sebagai jenis, bagian, alat, atau kegiatan. Catat alasan singkat untuk setiap opsi sebelum memilih. Hindari menganggap semua istilah teknis dalam teks merupakan satu kelompok."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Bidang",
+        "Umum",
+        "Khusus"
+      ],
+      "rows": [
+        [
+          "Kesehatan",
+          "alat kesehatan",
+          "tensimeter, stetoskop"
+        ],
+        [
+          "Pertanian",
+          "tanaman pangan",
+          "padi, jagung"
+        ],
+        [
+          "Seni",
+          "karya seni rupa",
+          "kolase, cukil kayu"
+        ],
+        [
+          "Transportasi",
+          "kendaraan darat",
+          "bus, kereta api, sepeda"
+        ],
+        [
+          "Lingkungan",
+          "pupuk organik",
+          "kompos, pupuk kandang"
+        ],
+        [
+          "Teknologi",
+          "perangkat masukan",
+          "papan ketik, tetikus"
+        ]
+      ]
+    },
+    "diagram": [
+      "Kendaraan",
+      "Kendaraan darat",
+      "Sepeda",
+      "Sepeda lipat"
+    ],
+    "worked": {
+      "text": "Di bengkel, mekanik memeriksa obeng, tang, dan kunci pas sebelum memperbaiki sepeda.",
+      "question": "Kata umum yang mencakup obeng, tang, dan kunci pas adalah?",
+      "answer": "Perkakas. Ketiga benda adalah jenis perkakas; sepeda adalah benda yang diperbaiki, bukan anggota kelompok tersebut."
+    },
+    "practice": [
+      {
+        "q": "Kata khusus dari alat musik?",
+        "options": [
+          "benda",
+          "angklung",
+          "hiburan"
+        ],
+        "a": 1,
+        "why": "Angklung merupakan jenis alat musik."
+      },
+      {
+        "q": "Kelompok yang mencakup nila dan lele?",
+        "options": [
+          "ikan",
+          "lele",
+          "kolam"
+        ],
+        "a": 0,
+        "why": "Keduanya jenis ikan; kolam adalah tempat."
+      },
+      {
+        "q": "Istilah yang paling spesifik untuk alat pengukur suhu?",
+        "options": [
+          "alat",
+          "benda",
+          "termometer"
+        ],
+        "a": 2,
+        "why": "Termometer memiliki fungsi pengukuran suhu."
+      },
+      {
+        "q": "Manakah kategori paling dekat bagi kompas, barometer, dan termometer jika teks menyebut semuanya dipakai sebagai alat ukur/pengamatan?",
+        "options": [
+          "Peralatan pengamatan",
+          "Unsur cuaca",
+          "Satuan pengukuran",
+          "Peralatan pengukur suhu"
+        ],
+        "a": 0,
+        "why": "Kompas, barometer dan termometer merupakan peralatan, bukan unsur atau satuan; tidak semuanya mengukur suhu."
+      },
+      {
+        "q": "Manakah hubungan jenis–kelompok, bukan bagian–keseluruhan?",
+        "options": [
+          "Sayap–burung",
+          "Ban–sepeda",
+          "Biola–alat musik",
+          "Halaman–buku"
+        ],
+        "a": 2,
+        "why": "Biola merupakan jenis alat musik. Tiga pasangan lainnya adalah bagian–keseluruhan."
+      },
+      {
+        "q": "Dalam laporan teknologi, “jaringan” menghubungkan komputer. Makna sesuai konteks?",
+        "options": [
+          "Kumpulan sel",
+          "Sistem perangkat yang terhubung",
+          "Anyaman tali",
+          "Kumpulan daun"
+        ],
+        "a": 1,
+        "why": "Kata komputer membatasi makna jaringan pada teknologi."
+      },
+      {
+        "q": "Kelompok paling tepat bagi novel, cerpen, dan puisi?",
+        "options": [
+          "Prosa fiksi",
+          "Buku pelajaran",
+          "Cerita pendek",
+          "Karya sastra"
+        ],
+        "a": 3,
+        "why": "Puisi bukan prosa fiksi; semua termasuk karya sastra."
+      },
+      {
+        "q": "Teks menyebut pupuk kompos dan pupuk kandang. Istilah umum terdekat?",
+        "options": [
+          "Pupuk organik",
+          "Bahan pertanian",
+          "Tanaman pangan",
+          "Alat budidaya"
+        ],
+        "a": 0,
+        "why": "Keduanya merupakan pupuk organik; bahan pertanian terlalu luas."
+      }
+    ],
+    "summary": "Uji hubungan cakupan makna dan gunakan konteks bidang. Kata khusus menamai anggota dengan lebih tepat.",
+    "reflection": "Tuliskan tiga pasangan kata umum–khusus dari lingkungan sekolah dan alasan pengelompokannya. Tambahkan satu contoh bukti dari teks, jelaskan mengapa pengecoh terdekat salah, dan sebutkan strategi yang akan kamu pakai pada simulasi."
+  },
+  {
+    "id": 2,
+    "title": "Identifikasi Objek dalam Teks Fiksi dan Nonfiksi",
+    "goal": "Murid dapat menemukan objek melalui ciri fisik, fungsi, lokasi, dan kosakata penanda dalam teks fiksi maupun nonfiksi.",
+    "sections": [
+      [
+        "Konsep dasar",
+        "Objek adalah sesuatu yang dibicarakan atau digambarkan, misalnya benda, tempat, makhluk hidup, atau alat. Teks tidak selalu menyebut nama objek secara langsung. Pembaca menggunakan petunjuk kosakata yang merujuk pada bentuk, bagian, bahan, fungsi, dan kebiasaan objek."
+      ],
+      [
+        "Fiksi dan nonfiksi",
+        "Dalam fiksi, ciri dapat muncul melalui tindakan tokoh: Rika menatap jarum penunjuk arah yang tetap menghadap utara. Dalam nonfiksi, ciri dapat muncul dalam uraian ilmiah: alat tersebut mempunyai jarum magnet yang menunjukkan arah. Keduanya dapat mengarah pada kompas."
+      ],
+      [
+        "Contoh sehari-hari",
+        "Di kantin, sebuah wadah memiliki tutup rapat dan dinding berlapis untuk mempertahankan suhu minuman. Petunjuk fungsi membedakannya dari gelas biasa. Di laboratorium, kaca objek dan lensa okuler merupakan petunjuk mikroskop."
+      ],
+      [
+        "Langkah mengerjakan soal",
+        "1. Tentukan objek yang dirujuk. 2. Garisbawahi ciri fisik dan fungsi. 3. Bandingkan dengan semua opsi. 4. Singkirkan pilihan yang bertentangan dengan satu ciri penting. 5. Pilih objek yang cocok dengan seluruh petunjuk utama."
+      ],
+      [
+        "Kesalahan umum",
+        "Mengandalkan satu ciri umum seperti berkaki tiga; memilih karena pengalaman pribadi; atau terpaku pada lokasi. Tripod kamera dan penyangga kanvas sama-sama dapat berkaki tiga, tetapi fungsinya berbeda."
+      ],
+      [
+        "Objek, referen, dan ciri pembeda",
+        "Objek dapat berupa benda, tempat, tokoh, makhluk hidup, atau gejala yang dijelaskan. Referen ialah hal yang dirujuk suatu kata atau frasa. Identifikasi dilakukan dengan mencocokkan petunjuk tekstual: bentuk, bagian, fungsi, letak, kegiatan, atau sebutan yang disediakan teks. Ciri umum dapat berlaku pada banyak objek; ciri pembeda mempersempit pilihan."
+      ],
+      [
+        "Membaca ciri objek dalam teks fiksi",
+        "Teks fiksi dapat menyebut benda atau tokoh melalui tindakan dan deskripsi, bukan selalu melalui namanya. Misalnya, “Rani membuka benda berengsel di dinding itu; dari balik kaca ia melihat jalan.” Jika teks telah menyebut jendela, pintu, dan lemari, cocokkan seluruh ciri, bukan hanya berengsel. Jangan menebak sifat atau perasaan tokoh yang tidak didukung petunjuk."
+      ],
+      [
+        "Membaca objek dalam teks nonfiksi",
+        "Pada teks laporan, ciri objek sering tersebar dalam klasifikasi, deskripsi bagian, dan fungsi. Misalnya teks memperkenalkan tiga alat ukur, lalu menyebut skala, sensor, atau tujuan penggunaan. Buat tabel mental objek–ciri–fungsi. Jika dua benda mempunyai fungsi mirip, gunakan pembeda yang eksplisit, seperti jenis ukuran atau bahan."
+      ],
+      [
+        "Rujukan kata ganti dan frasa",
+        "Kata ia, mereka, benda itu, alat tersebut, dan sejenisnya menunjuk referen yang sudah diperkenalkan. Telusuri nomina sebelumnya, periksa jumlah dan fungsi, kemudian baca kalimat lanjutan. Referen tidak selalu kata benda terdekat. “Rina menaruh atlas di atas meja. Buku itu terbuka pada peta Sumatra.” Buku itu mengacu pada atlas, bukan meja."
+      ],
+      [
+        "Membedakan objek, ciri dan kegunaan",
+        "“Berbentuk silinder” adalah ciri; “menyimpan air” fungsi; “di sudut ruang” lokasi; “tabung” nama benda. Ketika soal menanyakan objek, pilih nama bendanya, bukan keterangannya. Pada pilihan ganda kompleks, tandai ciri yang benar-benar melekat pada objek yang ditanyakan, bukan ciri benda lain yang dibahas di paragraf yang sama."
+      ],
+      [
+        "Bedah soal dengan beberapa kandidat",
+        "Teks: Di ruang pamer ada replika kapal, kompas, dan peta. Petugas memutar benda kecil berjarum itu sebelum menjelaskan arah pelayaran; replika kapal berada di balik kaca. Pertanyaan: benda yang diputar adalah? Jawaban kompas. Jarum dan arah pelayaran menjadi bukti; peta berkaitan dengan arah, tetapi teks tidak menyebut peta berjarum. Replika kapal berada di tempat berbeda."
+      ],
+      [
+        "Strategi pencocokan bukti",
+        "Buat empat kolom: opsi, ciri 1, ciri 2, dan status. Coret opsi yang bertentangan dengan satu ciri penting. Pada soal kategori, tandai sesuai hanya jika keseluruhan pernyataan cocok. Kalimat dengan satu bagian benar dan satu bagian salah tetap tidak sesuai."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Jenis petunjuk",
+        "Contoh",
+        "Objek"
+      ],
+      "rows": [
+        [
+          "Bagian",
+          "jarum magnet",
+          "kompas"
+        ],
+        [
+          "Fungsi",
+          "mengukur suhu",
+          "termometer"
+        ],
+        [
+          "Bentuk dan fungsi",
+          "lensa, memperbesar benda kecil",
+          "mikroskop"
+        ],
+        [
+          "Ciri fisik dan fungsi",
+          "Benda berjarum penunjuk arah",
+          "kompas"
+        ],
+        [
+          "Isi",
+          "Buku berisi peta",
+          "atlas"
+        ],
+        [
+          "Fungsi",
+          "Benda berpenutup penjaga suhu",
+          "termos"
+        ]
+      ]
+    },
+    "diagram": [
+      "Baca teks",
+      "Kumpulkan ciri",
+      "Cocokkan semua ciri",
+      "Tentukan objek"
+    ],
+    "worked": {
+      "text": "Di tepi lapangan, alat berdiri tegak dengan penampang corong. Air hujan masuk ke wadah berskala; petugas mencatat jumlahnya setiap pagi.",
+      "question": "Objek apa yang digambarkan?",
+      "answer": "Penakar hujan. Corong dan wadah berskala yang mengumpulkan air hujan membedakannya dari alat pengukur angin."
+    },
+    "practice": [
+      {
+        "q": "Objek mempunyai senar, badan berongga, dan dimainkan dengan dipetik. Apakah objeknya?",
+        "options": [
+          "seruling",
+          "gitar",
+          "gendang"
+        ],
+        "a": 1,
+        "why": "Senar dan cara dipetik menunjuk gitar."
+      },
+      {
+        "q": "Petunjuk paling menentukan untuk termometer?",
+        "options": [
+          "berwarna putih",
+          "ada di kelas",
+          "mengukur suhu"
+        ],
+        "a": 2,
+        "why": "Fungsi mengukur suhu paling spesifik."
+      },
+      {
+        "q": "Alat dengan kaca objek dan lensa okuler?",
+        "options": [
+          "mikroskop",
+          "teleskop",
+          "kompas"
+        ],
+        "a": 0,
+        "why": "Kedua bagian tersebut khas mikroskop."
+      },
+      {
+        "q": "Di ruang pamer ada patung, lukisan, dan bingkai. Benda yang menampilkan warna pada kanvas adalah…",
+        "options": [
+          "Bingkai",
+          "Lukisan",
+          "Patung",
+          "Ruang pamer"
+        ],
+        "a": 1,
+        "why": "Kanvas dan warna merujuk lukisan, bukan bingkai."
+      },
+      {
+        "q": "Dina membawa termos dan gelas. Benda berpenutup yang menjaga suhu air itu diletakkan di meja. Referennya?",
+        "options": [
+          "Meja",
+          "Gelas",
+          "Termos",
+          "Air"
+        ],
+        "a": 2,
+        "why": "Menjaga suhu air adalah ciri pembeda termos."
+      },
+      {
+        "q": "Teks menyebut dua petugas. Sinta mencatat hasil, Bima mengatur alat. Siapa yang mengatur alat?",
+        "options": [
+          "Sinta",
+          "Keduanya",
+          "Petugas yang mencatat",
+          "Bima"
+        ],
+        "a": 3,
+        "why": "Teks menyebut Bima secara eksplisit."
+      },
+      {
+        "q": "“Buku itu berisi peta pulau dan benua.” Jika opsi kamus, atlas, novel, katalog, pilih…",
+        "options": [
+          "Atlas",
+          "Kamus",
+          "Novel",
+          "Katalog"
+        ],
+        "a": 0,
+        "why": "Peta merupakan ciri pembeda atlas."
+      },
+      {
+        "q": "Dalam teks, jaring dipasang di kolam untuk menangkap ikan. Yang menjadi alat, bukan objek tangkapan, adalah…",
+        "options": [
+          "Kolam",
+          "Ikan",
+          "Jaring",
+          "Air"
+        ],
+        "a": 2,
+        "why": "Jaring merupakan alat yang digunakan."
+      }
+    ],
+    "summary": "Gunakan gabungan ciri, terutama fungsi dan bagian khas; jangan hanya menebak dari satu kata.",
+    "reflection": "Deskripsikan sebuah benda tanpa menyebut namanya. Catat tiga petunjuk penentu. Tambahkan satu contoh bukti dari teks, jelaskan mengapa pengecoh terdekat salah, dan sebutkan strategi yang akan kamu pakai pada simulasi."
+  },
+  {
+    "id": 3,
+    "title": "Ikhtisar dan Bagan",
+    "goal": "Murid dapat memilih informasi utama, menyusun ikhtisar yang akurat, serta mengubah informasi menjadi bagan yang tepat.",
+    "sections": [
+      [
+        "Konsep dasar",
+        "Ikhtisar adalah penyajian kembali inti informasi secara ringkas tanpa mengubah makna. Ikhtisar tidak harus mengikuti susunan kalimat sumber, tetapi fakta, hubungan sebab akibat, dan urutan yang penting harus dipertahankan. Bagan menyajikan hubungan informasi secara visual."
+      ],
+      [
+        "Memilih bentuk bagan",
+        "Gunakan bagan alir untuk tahapan kegiatan; bagan pohon untuk klasifikasi atau pembagian tugas; bagan sebab-akibat untuk menunjukkan hubungan masalah dan akibat. Jangan mengubah hubungan sejajar menjadi urutan waktu apabila teks tidak menyatakannya."
+      ],
+      [
+        "Contoh sehari-hari",
+        "Pengurus kelas memilah sampah, menimbang, dan mencatat berat. Ikhtisar: pengurus kelas mengelola sampah melalui pemilahan, penimbangan, dan pencatatan. Bagan alir mempertahankan ketiga tahap. Warna kantong tidak perlu dimasukkan kecuali menjadi informasi penting."
+      ],
+      [
+        "Langkah mengerjakan soal",
+        "1. Baca seluruh teks. 2. Temukan topik dan inti setiap bagian. 3. Tandai penanda hubungan seperti setelah, karena, sehingga, dan terdiri atas. 4. Buang rincian yang tidak diperlukan. 5. Susun kalimat ringkas atau bagan. 6. Cocokkan kembali dengan teks sumber."
+      ],
+      [
+        "Kesalahan umum",
+        "Menambahkan opini; menukar sebab dengan akibat; menghapus tindakan utama; menganggap semua detail sama penting; atau membalik urutan prosedur. Ikhtisar yang pendek tetapi salah fakta tetap tidak tepat."
+      ],
+      [
+        "Ikhtisar, ringkasan, dan peta informasi",
+        "Ikhtisar ialah penyajian kembali pokok informasi dengan bentuk lebih padat. Ikhtisar boleh menata ulang urutan untuk memperjelas hubungan, tetapi tidak boleh mengubah fakta, cakupan, syarat, atau hubungan. Ringkasan umumnya mengikuti urutan sumber lebih dekat. Bagan memvisualkan hubungan, seperti urutan langkah, hierarki, sebab-akibat, atau perbandingan."
+      ],
+      [
+        "Memilih inti dan rincian",
+        "Tandai topik tiap paragraf lalu tulis inti dalam satu klausa. Bedakan informasi pokok dari contoh, angka penunjang, dan rincian situasional. Rincian tetap penting apabila membatasi makna, misalnya “hanya peserta terdaftar” atau “kecuali hari libur”. Ikhtisar bukan sekadar mengambil kalimat pertama setiap paragraf."
+      ],
+      [
+        "Empat bentuk bagan",
+        "Bagan alur: langkah A → B → C. Bagan hierarki: kelompok umum bercabang menjadi jenis-jenis. Bagan sebab-akibat: sebab yang dinyatakan → dampak. Bagan perbandingan: dua objek dinilai menurut aspek yang sama. Pilih bentuk sesuai struktur teks, bukan sesuai bentuk yang terlihat paling menarik."
+      ],
+      [
+        "Menjaga urutan dan hubungan logis",
+        "Penanda sebelum, sesudah, kemudian, hingga menunjukkan urutan. Karena, akibatnya, sehingga dapat menandai hubungan sebab-akibat. Namun dan sedangkan menunjukkan pertentangan atau perbandingan. “Setelah A, B dilakukan” bukan berarti A menyebabkan B. Dalam ikhtisar, pertahankan hubungan yang dinyatakan, bukan hubungan baru hasil dugaan."
+      ],
+      [
+        "Mempertahankan batas dan kuantitas",
+        "Perhatikan kata sebagian, semua, beberapa, hanya, minimal, maksimal, belum, dan tidak. Mengganti “sebagian peserta” dengan “semua peserta” mengubah makna. Demikian juga mengubah “uji coba selama dua minggu” menjadi “program tetap”. Ikhtisar yang lebih singkat tetap harus mempertahankan batas yang menentukan isi."
+      ],
+      [
+        "Bedah dua ikhtisar",
+        "Teks: Sekolah membuka kelas membaca dua hari seminggu. Kelas VII menggunakan cerita pendek, sedangkan kelas VIII membaca artikel. Program dievaluasi setelah empat minggu. Ikhtisar A: Sekolah mengadakan kelas membaca dua hari seminggu dengan bacaan berbeda untuk kelas VII dan VIII, lalu mengevaluasinya setelah empat minggu. Ikhtisar B: Semua kelas membaca cerita pendek setiap hari selama empat minggu. A tepat; B mengubah frekuensi, sasaran, dan jenis bacaan."
+      ],
+      [
+        "Strategi menyusun bagan dan ikhtisar",
+        "Baca keseluruhan → beri label inti tiap paragraf → tentukan hubungan antargagasan → susun bagan atau ikhtisar → cocokkan setiap simpul dengan teks. Cek apakah ada simpul yang hilang, arah panah terbalik, atau klaim baru. Untuk MCMA, evaluasi setiap potongan informasi terpisah; untuk kategori, cek ketepatan keseluruhan pernyataan."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Hubungan",
+        "Penanda",
+        "Bentuk bagan"
+      ],
+      "rows": [
+        [
+          "Urutan",
+          "kemudian, setelah",
+          "alur"
+        ],
+        [
+          "Klasifikasi",
+          "terdiri atas, dibagi",
+          "pohon"
+        ],
+        [
+          "Sebab-akibat",
+          "karena, sehingga",
+          "panah sebab-akibat"
+        ],
+        [
+          "Proses",
+          "mula-mula, kemudian",
+          "pendaftaran → verifikasi → kartu"
+        ],
+        [
+          "Sebab-akibat",
+          "karena, sehingga",
+          "hujan → kegiatan dipindah"
+        ],
+        [
+          "Perbandingan",
+          "sedangkan, berbeda dengan",
+          "jadwal pagi vs sore"
+        ]
+      ]
+    },
+    "diagram": [
+      "Sampah dipilah",
+      "Ditimbang",
+      "Berat dicatat",
+      "Diserahkan"
+    ],
+    "worked": {
+      "text": "Tim literasi mengumpulkan usulan buku dari setiap kelas, menyeleksi berdasarkan kebutuhan, dan menyerahkan daftar kepada perpustakaan.",
+      "question": "Bagaimana ikhtisar yang tepat?",
+      "answer": "Tim literasi menghimpun dan menyeleksi usulan buku sebelum menyerahkan daftar kepada perpustakaan. Tiga tindakan utama dipertahankan dan tidak ada informasi baru."
+    },
+    "practice": [
+      {
+        "q": "Teks berisi langkah mencuci, mengiris, lalu mengeringkan. Bentuk bagan?",
+        "options": [
+          "pohon",
+          "alur",
+          "perbandingan"
+        ],
+        "a": 1,
+        "why": "Ketiga tindakan mempunyai urutan waktu."
+      },
+      {
+        "q": "Tiga tim bekerja sejajar dengan tugas berbeda. Bentuk bagan?",
+        "options": [
+          "alur waktu",
+          "sebab akibat",
+          "pohon pembagian"
+        ],
+        "a": 2,
+        "why": "Tugas sejajar sesuai bagan bercabang."
+      },
+      {
+        "q": "Apa syarat ikhtisar yang akurat?",
+        "options": [
+          "mempertahankan inti dan hubungan fakta",
+          "menambah kesimpulan pribadi",
+          "mengutip semua detail"
+        ],
+        "a": 0,
+        "why": "Ikhtisar ringkas tanpa mengubah makna."
+      },
+      {
+        "q": "Teks: Daftar, verifikasi, lalu pengambilan kartu. Bagan tepat?",
+        "options": [
+          "Daftar → kartu → verifikasi",
+          "Daftar → verifikasi → kartu",
+          "Verifikasi → daftar → kartu",
+          "Kartu → daftar → verifikasi"
+        ],
+        "a": 1,
+        "why": "Urutan ditunjukkan secara eksplisit."
+      },
+      {
+        "q": "“Hanya kelas VIII ikut uji coba selama tiga hari.” Ikhtisar tepat?",
+        "options": [
+          "Seluruh SMP ikut uji coba",
+          "Kelas VIII ikut program permanen",
+          "Uji coba tiga hari untuk kelas VIII",
+          "Uji coba bagi kelas VIII selama tiga minggu"
+        ],
+        "a": 2,
+        "why": "Cakupan kelas dan durasi dipertahankan."
+      },
+      {
+        "q": "Teks membandingkan jadwal kelas pagi dan sore. Bagan terbaik?",
+        "options": [
+          "Bagan perbandingan",
+          "Bagan keturunan",
+          "Bagan siklus air",
+          "Bagan sebab tunggal"
+        ],
+        "a": 0,
+        "why": "Perbandingan menyandingkan aspek jadwal yang sama."
+      },
+      {
+        "q": "“Karena hujan deras, latihan dipindah ke aula.” Bagan tepat?",
+        "options": [
+          "Aula → hujan",
+          "Latihan → hujan",
+          "Hujan → latihan dibatalkan",
+          "Hujan deras → pemindahan latihan"
+        ],
+        "a": 3,
+        "why": "Dampaknya pemindahan, bukan pembatalan."
+      },
+      {
+        "q": "“Sebagian buku dipinjam, sisanya ditata.” Ikhtisar yang tidak mengubah makna?",
+        "options": [
+          "Semua buku dipinjam",
+          "Sebagian dipinjam, sebagian ditata",
+          "Buku seluruhnya ditata",
+          "Buku tidak dipinjam"
+        ],
+        "a": 1,
+        "why": "Kata sebagian dan sisanya harus dipertahankan."
+      }
+    ],
+    "summary": "Pertahankan informasi inti, hubungan, dan urutan yang penting. Gunakan bentuk bagan sesuai struktur teks.",
+    "reflection": "Buat bagan alir dari aktivitas pagi di sekolah; jelaskan rincian yang tidak perlu dimasukkan. Tambahkan satu contoh bukti dari teks, jelaskan mengapa pengecoh terdekat salah, dan sebutkan strategi yang akan kamu pakai pada simulasi."
+  },
+  {
+    "id": 4,
+    "title": "Informasi Tersurat",
+    "goal": "Murid dapat menemukan informasi yang dinyatakan secara langsung, membedakan informasi yang tertulis dengan asumsi, dan membuktikan jawaban menggunakan kutipan teks.",
+    "sections": [
+      [
+        "Konsep dasar",
+        "Informasi tersurat adalah informasi yang disampaikan langsung melalui kata, kalimat, angka, tabel, atau keterangan dalam teks. Jawaban dapat diparafrasakan, tetapi maknanya tidak boleh berubah. Informasi tersirat membutuhkan inferensi; modul ini berfokus pada informasi yang tertulis."
+      ],
+      [
+        "Pemetaan pertanyaan",
+        "Apa menanyakan peristiwa atau benda; siapa menanyakan pelaku; kapan menanyakan waktu; di mana menanyakan tempat; mengapa menanyakan alasan yang disebut; bagaimana menanyakan cara atau proses. Perhatikan batasan seperti maksimal, sebelum, sesudah, hanya, dan kecuali."
+      ],
+      [
+        "Contoh sehari-hari",
+        "Pengumuman menyatakan pendaftaran berlangsung 4–10 Agustus dan karya dikumpulkan 12 Agustus. Tanggal 10 adalah akhir pendaftaran, bukan akhir pengumpulan. Pada laporan jumlah buku, 20 buku fiksi dan 10 buku nonfiksi tidak boleh tertukar."
+      ],
+      [
+        "Langkah mengerjakan soal",
+        "1. Baca pertanyaan dan tandai kata kunci. 2. Temukan bagian teks yang memuat kata kunci atau padanannya. 3. Baca kalimat lengkap beserta keterangannya. 4. Bandingkan setiap opsi dengan teks. 5. Tunjukkan bukti langsung. Untuk MCMA periksa semua opsi secara mandiri; untuk kategori putuskan setiap pernyataan."
+      ],
+      [
+        "Kesalahan umum",
+        "Mencocokkan kata tanpa membaca konteks; menukar jumlah dan waktu; menyimpulkan sesuatu yang masuk akal tetapi tidak tertulis; menganggap satu opsi benar membuat semua opsi lain salah dalam MCMA."
+      ],
+      [
+        "Informasi tersurat dan tersirat",
+        "Informasi tersurat dinyatakan secara langsung, meski soal dapat menggunakan parafrasa. Informasi tersirat memerlukan inferensi di luar pernyataan langsung. Jika teks menyebut rapat dimulai pukul 08.00, waktu itu tersurat. Menyatakan peserta pasti datang lebih awal merupakan dugaan jika teks tidak menyebutnya. Subkompetensi ini menuntut ketepatan informasi eksplisit."
+      ],
+      [
+        "Peta informasi ADIKSIMBA",
+        "Gunakan apa, di mana, kapan, siapa, mengapa, dan bagaimana sebagai pemandu pencarian. Tidak semua pertanyaan memiliki jawaban di teks. Untuk “mengapa”, cari sebab yang benar-benar dinyatakan. Untuk “bagaimana”, telusuri langkah atau mekanisme yang tertulis. Jangan menjawab berdasarkan pengalaman pribadi jika informasi yang diminta tidak tersedia."
+      ],
+      [
+        "Parafrasa setara makna",
+        "Pernyataan dapat benar walaupun tidak memakai kata yang persis sama dengan teks. “Pendaftaran ditutup pada Jumat” setara dengan “Jumat merupakan hari terakhir pendaftaran” jika konteks menunjukkan Jumat termasuk hari pendaftaran. Namun “semua peserta diterima” tidak setara dengan “peserta dapat mendaftar”. Periksa pelaku, tindakan, waktu, syarat, dan cakupan."
+      ],
+      [
+        "Negasi, pengecualian, dan syarat",
+        "Kata tidak, belum, kecuali, hanya, apabila, paling lambat, serta sekurang-kurangnya sangat menentukan. “Peserta boleh hadir tanpa kartu jika membawa surat pengantar” tidak berarti semua peserta bebas datang tanpa kartu. Jika opsi mencabut syarat atau mengubah pengecualian menjadi aturan umum, opsi tidak sesuai."
+      ],
+      [
+        "Informasi lintas paragraf dan tabel",
+        "Bila teks memuat dua paragraf, tabel, atau jadwal, cocokkan informasi dari bagian yang benar. Misalnya tabel memuat hari dan kelompok, sedangkan paragraf menjelaskan pengecualian. Pernyataan dinilai benar hanya jika semua unsur cocok. Jangan menukar nama kelompok, satuan, tanggal, atau tahap kegiatan."
+      ],
+      [
+        "Bedah soal dengan pengecoh dekat",
+        "Teks: Pelatihan berlangsung Rabu dan Jumat. Peserta Rabu membawa buku catatan; peserta Jumat membawa laptop. Peserta yang berhalangan wajib melapor sehari sebelumnya. Pernyataan yang tepat: peserta Jumat membawa laptop. Pernyataan “semua peserta membawa laptop” tidak sesuai; “peserta yang berhalangan boleh langsung tidak hadir” menghilangkan kewajiban melapor."
+      ],
+      [
+        "Strategi bukti sebelum jawaban",
+        "Tandai kata kunci pertanyaan → cari lokasi informasi → baca kalimat sebelum/sesudah → padankan tiap opsi dengan bukti → periksa pembatas dan negasi. Pada kategori, tuliskan T (tertulis sesuai) atau TS (tidak sesuai/tidak didukung). Pernyataan yang mungkin benar di dunia nyata belum tentu benar berdasarkan teks."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Pertanyaan",
+        "Informasi",
+        "Contoh bukti"
+      ],
+      "rows": [
+        [
+          "Kapan?",
+          "waktu",
+          "pukul 08.00"
+        ],
+        [
+          "Siapa?",
+          "pelaku",
+          "tim OSIS"
+        ],
+        [
+          "Berapa?",
+          "jumlah",
+          "18 peserta"
+        ],
+        [
+          "Di mana?",
+          "tempat",
+          "perpustakaan"
+        ],
+        [
+          "Siapa yang boleh hadir?",
+          "peserta terdaftar saja",
+          "“Hanya peserta terdaftar”"
+        ],
+        [
+          "Kapan tidak berlaku?",
+          "hari libur dikecualikan",
+          "“Kecuali hari libur”"
+        ],
+        [
+          "Apakah sudah selesai?",
+          "masih belum selesai",
+          "“Belum selesai”"
+        ]
+      ]
+    },
+    "diagram": [
+      "Pertanyaan",
+      "Kata kunci",
+      "Bukti teks",
+      "Jawaban"
+    ],
+    "worked": {
+      "text": "Klub jurnalistik bertemu setiap Rabu pukul 14.30 di ruang multimedia. Peserta membawa buku catatan.",
+      "question": "Kapan dan di mana pertemuan berlangsung?",
+      "answer": "Setiap Rabu pukul 14.30 di ruang multimedia. Kedua keterangan tercantum pada kalimat pertama."
+    },
+    "practice": [
+      {
+        "q": "Teks: Rina membeli dua buku dan tiga pensil. Berapa pensil?",
+        "options": [
+          "dua",
+          "tiga",
+          "lima"
+        ],
+        "a": 1,
+        "why": "Jumlah pensil tertulis tiga."
+      },
+      {
+        "q": "Teks: Kegiatan dimulai Jumat di aula. Tempat kegiatan?",
+        "options": [
+          "aula",
+          "perpustakaan",
+          "lapangan"
+        ],
+        "a": 0,
+        "why": "Aula disebut langsung."
+      },
+      {
+        "q": "Teks: Pendaftaran maksimal 10 peserta. Pernyataan sesuai?",
+        "options": [
+          "harus 10 peserta",
+          "minimal 10 peserta",
+          "tidak lebih dari 10 peserta"
+        ],
+        "a": 2,
+        "why": "Maksimal berarti batas atas."
+      },
+      {
+        "q": "Teks: Loket buka Senin–Kamis, kecuali hari libur. Pernyataan sesuai?",
+        "options": [
+          "Loket buka setiap hari",
+          "Loket buka semua hari libur",
+          "Loket buka Senin–Kamis nonlibur",
+          "Loket buka Jumat"
+        ],
+        "a": 2,
+        "why": "Pengecualian hari libur harus dipertahankan."
+      },
+      {
+        "q": "Teks: Peserta yang membawa kartu dapat langsung masuk. Yang tersurat?",
+        "options": [
+          "Peserta berkartu dapat langsung masuk",
+          "Peserta tanpa kartu pasti ditolak",
+          "Semua peserta mendapat kartu",
+          "Kartu dibagikan di pintu"
+        ],
+        "a": 0,
+        "why": "Tiga opsi lain tidak dinyatakan."
+      },
+      {
+        "q": "Teks: Rapat ditunda karena ruang dipakai ujian. Alasan penundaan?",
+        "options": [
+          "Peserta terlambat",
+          "Guru sakit",
+          "Ujian dibatalkan",
+          "Ruang dipakai ujian"
+        ],
+        "a": 3,
+        "why": "Hubungan sebab dinyatakan langsung."
+      },
+      {
+        "q": "Teks: 18 siswa hadir; 4 siswa izin. Pernyataan sesuai?",
+        "options": [
+          "22 siswa hadir",
+          "4 siswa izin",
+          "18 siswa izin",
+          "4 siswa hadir"
+        ],
+        "a": 1,
+        "why": "Jangan menukar jumlah dengan kategori."
+      },
+      {
+        "q": "Teks: Pendaftaran daring sampai Kamis; luring sampai Jumat. Pernyataan tepat?",
+        "options": [
+          "Keduanya berakhir Kamis",
+          "Daring berakhir Jumat",
+          "Luring berakhir Jumat",
+          "Luring berakhir Kamis"
+        ],
+        "a": 2,
+        "why": "Teks membedakan batas dua cara pendaftaran."
+      }
+    ],
+    "summary": "Gunakan bukti yang tertulis, perhatikan batasan, dan hindari asumsi. Jawaban tepat dapat dibuktikan dengan teks.",
+    "reflection": "Temukan pengumuman di sekolah. Tulis empat pertanyaan tersurat dan kutip bukti jawaban masing-masing. Tambahkan satu contoh bukti dari teks, jelaskan mengapa pengecoh terdekat salah, dan sebutkan strategi yang akan kamu pakai pada simulasi."
+  }
 ]
