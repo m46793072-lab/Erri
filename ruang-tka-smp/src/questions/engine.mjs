@@ -1,0 +1,4 @@
+export const shuffle = a => {const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+export const types=['pg','mcma','kategori'];
+export function selectQuestions(bank){const extra=shuffle(types);const matrix=[[3,3,2],[3,2,3],[2,3,2],[2,2,3]];return shuffle(matrix.flatMap((row,c)=>row.flatMap((n,t)=>{const pool=bank.filter(q=>q.competency===c+1&&q.type===extra[t]);if(pool.length<n)throw Error('Bank soal kurang');return shuffle(pool).slice(0,n)}))).map(q=>({...q,options:shuffle(q.options)}))}
+export function correct(q,a){if(q.type==='kategori')return a&&typeof a==='object'&&!Array.isArray(a)&&Object.keys(a).length===q.options.length&&q.options.every(o=>a[o.id]===q.correct.includes(o.id));return Array.isArray(a)&&a.length===q.correct.length&&new Set(a).size===a.length&&q.correct.every(x=>a.includes(x))}
